@@ -1,5 +1,6 @@
 BOSS RALLY - REVIVED
 https://github.com/XSauroxPlayer/BossRally-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Boss Rally (Boss Game Studios / SouthPeak Interactive, 1999) for Windows 10 and 11.
 No installation and no CD needed: run BossRally.exe.

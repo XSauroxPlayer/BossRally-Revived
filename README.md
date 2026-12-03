@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![A Quick Race on Coastline at 1920x1440](docs/screenshot.png)
 
 **Boss Rally** (Boss Game Studios / SouthPeak Interactive, 1999) running on Windows 10 and 11. The game was made for
@@ -124,3 +126,7 @@ Environment variables read by `ddraw.dll` and the launcher:
 
 The code in this repository is under the [MIT License](LICENSE); `wrapper\src\third_party\stb_vorbis.c` is public
 domain (Sean Barrett). Boss Rally and its data belong to their rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

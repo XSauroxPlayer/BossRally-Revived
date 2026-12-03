@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Una Quick Race su Coastline a 1920x1440](docs/screenshot.png)
 
 **Boss Rally** (Boss Game Studios / SouthPeak Interactive, 1999) su Windows 10 e 11. Il gioco era fatto per
@@ -93,3 +95,7 @@ nel [README in inglese](README.md#building) e in `NOTES.md`.
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE); `wrapper\src\third_party\stb_vorbis.c` è di pubblico
 dominio (Sean Barrett). Boss Rally e i suoi dati appartengono ai rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
